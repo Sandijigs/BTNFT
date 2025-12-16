@@ -1,0 +1,29 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bitcoin-inspired BITF logo -->
+  <circle cx="100" cy="100" r="95" fill="#FFC107" stroke="#FF6F00" stroke-width="5"/>
+
+  <!-- Rotated B symbol -->
+  <g transform="translate(100, 100)">
+    <g transform="rotate(15)">
+      <!-- Stylized B -->
+      <path d="M -30 -50 L -30 50 L 10 50 C 25 50 35 40 35 25 C 35 15 28 10 20 8 C 28 6 33 0 33 -12 C 33 -27 23 -37 8 -37 L -30 -50 Z"
+            fill="#1A1A1A" stroke="#1A1A1A" stroke-width="2"/>
+
+      <!-- Upper curve of B -->
+      <path d="M -10 -35 L 5 -35 C 15 -35 18 -30 18 -22 C 18 -14 15 -10 5 -10 L -10 -10 Z"
+            fill="#FFC107"/>
+
+      <!-- Lower curve of B -->
+      <path d="M -10 0 L 8 0 C 18 0 20 6 20 15 C 20 24 18 30 8 30 L -10 30 Z"
+            fill="#FFC107"/>
+
+      <!-- Bitcoin stripes -->
+      <line x1="-35" y1="-55" x2="5" y2="-45" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+      <line x1="-35" y1="55" x2="5" y2="45" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Decorative ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#FF8F00" stroke-width="2" opacity="0.5"/>
+  <circle cx="100" cy="100" r="75" fill="none" stroke="#FFCA28" stroke-width="1" opacity="0.3"/>
+</svg>

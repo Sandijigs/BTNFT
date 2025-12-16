@@ -1,0 +1,40 @@
+{
+  "name": "bitf-token-ecosystem",
+  "version": "1.0.0",
+  "description": "Bitcoin-native fungible token ecosystem with staking, vaults, and tipping",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "deploy:testnet": "node scripts/deploy.js testnet",
+    "deploy:mainnet": "node scripts/deploy.js mainnet",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "check": "clarinet check",
+    "console": "clarinet console"
+  },
+  "keywords": [
+    "bitcoin",
+    "stacks",
+    "clarity",
+    "defi",
+    "fungible-token",
+    "sip010",
+    "staking",
+    "vault",
+    "tipping"
+  ],
+  "author": "BITF Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@hirosystems/clarinet-sdk": "^2.8.0",
+    "@stacks/transactions": "^6.15.0",
+    "vitest": "^1.6.0"
+  },
+  "dependencies": {
+    "@stacks/connect": "^7.8.3",
+    "@stacks/network": "^6.15.0",
+    "@stacks/wallet-sdk": "^7.2.0",
+    "dotenv": "^16.4.5"
+  }
+}

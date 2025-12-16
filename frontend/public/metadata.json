@@ -1,0 +1,100 @@
+{
+  "name": "Bitcoin Internet Fungible",
+  "symbol": "BITF",
+  "description": "Bitcoin-native DeFi token ecosystem with staking, collateralized vaults, and tipping functionality. Built on Stacks, secured by Bitcoin.",
+  "decimals": 8,
+  "total_supply": "100000000",
+  "max_supply": "100000000",
+  "image": "https://bitf.finance/logo.svg",
+  "external_url": "https://bitf.finance",
+  "properties": {
+    "category": "fungible-token",
+    "standard": "SIP-010",
+    "blockchain": "Stacks",
+    "consensus": "Bitcoin",
+    "clarity_version": "2.5",
+    "epoch": "2.5"
+  },
+  "features": {
+    "staking": {
+      "enabled": true,
+      "lock_periods": [
+        {
+          "duration": "7 days",
+          "blocks": 1008,
+          "apr": "10%",
+          "multiplier": "1.1x"
+        },
+        {
+          "duration": "30 days",
+          "blocks": 4320,
+          "apr": "30%",
+          "multiplier": "1.3x"
+        },
+        {
+          "duration": "90 days",
+          "blocks": 12960,
+          "apr": "60%",
+          "multiplier": "1.6x"
+        }
+      ]
+    },
+    "vaults": {
+      "enabled": true,
+      "collateral_types": ["STX", "sBTC"],
+      "min_collateral_ratio": "150%",
+      "liquidation_ratio": "120%",
+      "stablecoin": "bitfUSD"
+    },
+    "tipping": {
+      "enabled": true,
+      "supports_messages": true,
+      "batch_tipping": true,
+      "htlc_swaps": true
+    }
+  },
+  "tokenomics": {
+    "distribution": {
+      "community_airdrop": "40%",
+      "staking_rewards": "30%",
+      "team_advisors": "15%",
+      "liquidity_pools": "10%",
+      "treasury": "5%"
+    },
+    "vesting": {
+      "team": "24 months linear",
+      "advisors": "12 months linear"
+    }
+  },
+  "social_links": {
+    "website": "https://bitf.finance",
+    "twitter": "https://twitter.com/bitftoken",
+    "discord": "https://discord.gg/bitftoken",
+    "telegram": "https://t.me/bitftoken",
+    "github": "https://github.com/bitf-token"
+  },
+  "contract_addresses": {
+    "testnet": {
+      "token": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-token",
+      "staking": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-staking",
+      "vault": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-vault",
+      "tipper": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-tipper"
+    },
+    "mainnet": {
+      "token": "TO_BE_DEPLOYED",
+      "staking": "TO_BE_DEPLOYED",
+      "vault": "TO_BE_DEPLOYED",
+      "tipper": "TO_BE_DEPLOYED"
+    }
+  },
+  "audits": [
+    {
+      "auditor": "Pending",
+      "date": "TBD",
+      "report_url": "TBD"
+    }
+  ],
+  "version": "1.0.0",
+  "launch_date": "2025-Q1",
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+[project]
+name = "bitf-token-ecosystem"
+description = "Bitcoin-native fungible token ecosystem with staking, vaults, and tipping"
+authors = ["BITF Team"]
+telemetry = false
+cache_dir = ".cache"
+requirements = []
+boot_contracts = ["bitf-token"]
+
+[contracts.bitf-token]
+path = "contracts/bitf-token.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.bitf-staking]
+path = "contracts/bitf-staking.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.bitf-vault]
+path = "contracts/bitf-vault.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.bitf-tipper]
+path = "contracts/bitf-tipper.clar"
+clarity_version = 2
+epoch = 2.5
+
+[repl]
+costs_version = 3
+parser_version = 2
