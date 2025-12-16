@@ -73,12 +73,24 @@
     "telegram": "https://t.me/bitftoken",
     "github": "https://github.com/bitf-token"
   },
+  "deployment": {
+    "status": "LIVE",
+    "network": "testnet",
+    "date": "2025-12-11",
+    "deployer": "ST12KRGRZ2N2Q5B8HKXHETGRD0JVF282TAAXNM1ZV"
+  },
   "contract_addresses": {
     "testnet": {
-      "token": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-token",
-      "staking": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-staking",
-      "vault": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-vault",
-      "tipper": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.bitf-tipper"
+      "token": "ST12KRGRZ2N2Q5B8HKXHETGRD0JVF282TAAXNM1ZV.bitf-token",
+      "staking": "ST12KRGRZ2N2Q5B8HKXHETGRD0JVF282TAAXNM1ZV.bitf-staking",
+      "vault": "ST12KRGRZ2N2Q5B8HKXHETGRD0JVF282TAAXNM1ZV.bitf-vault",
+      "tipper": "ST12KRGRZ2N2Q5B8HKXHETGRD0JVF282TAAXNM1ZV.bitf-tipper",
+      "transaction_ids": {
+        "token": "166f10c514c732a84df243fcf0090780660988b07804a3325c925edde3123a80",
+        "staking": "03e5a73db794759ed7981271d6893f433b2f70ce0c7878ab64f202df66066471",
+        "vault": "7ccf4cef76497638fe6ff5438ecf64a5e917d984fb7f2d948610987b63bae5d1",
+        "tipper": "598c2fc7e013292994ffeccfd786859f7cca0e2602f0c01d07e694c363db322c"
+      }
     },
     "mainnet": {
       "token": "TO_BE_DEPLOYED",
